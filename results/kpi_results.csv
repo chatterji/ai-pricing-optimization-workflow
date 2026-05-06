@@ -1,0 +1,5 @@
+metric,before,after,impact
+request_initiation_time,up to 3 days,under 1 hour,major cycle-time reduction
+intake_method,manual email review,AI-assisted extraction,reduced manual effort
+validation_method,manual review,automated validation rules,improved consistency
+workflow_visibility,limited,structured workflow summary,better monitoring

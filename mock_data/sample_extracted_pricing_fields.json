@@ -1,0 +1,14 @@
+{
+  "supplier": "Sample Beverage Supplier",
+  "market": "Florida Sample Market",
+  "product": "Sample Lager 12pk 12oz",
+  "product_id": "123456",
+  "promotion_type": "BOGO",
+  "frontline_ptr": 32.1,
+  "promotion_ptr": 17.4,
+  "quantity_demand": 1,
+  "start_date": "2024-04-01",
+  "end_date": "2024-04-30",
+  "rebate_support": 14.7,
+  "supplier_contact": "Sample Supplier Contact"
+}

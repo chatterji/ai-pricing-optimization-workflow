@@ -1,0 +1,22 @@
+Subject: BOGO Pricing Request - Sample Supplier - April Promotion
+
+Hello Pricing Team,
+
+Please update pricing for the following April promotion.
+
+Supplier: Sample Beverage Supplier
+Market: Florida Sample Market
+Product: Sample Lager 12pk 12oz
+Product ID: 123456
+Promotion Type: BOGO
+Frontline PTR: 32.10
+Promotion PTR: 17.40
+Quantity Demand: 1
+Start Date: 2024-04-01
+End Date: 2024-04-30
+Rebate Support: 14.70
+
+Please confirm once the update has been initiated.
+
+Thank you,
+Sample Supplier Contact

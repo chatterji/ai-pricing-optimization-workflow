@@ -1,0 +1,12 @@
+flowchart TD
+    A[Supplier Email Request] --> B[AI Intake Layer]
+    B --> C[Field Extraction]
+    C --> D[Validation Engine]
+    D --> E{Valid Request?}
+    E -- No --> F[Conversational Follow-Up]
+    F --> C
+    E -- Yes --> G[Human Review]
+    G --> H[Structured Pricing Payload]
+    H --> I[Templates / Tracker / VIP Update]
+    I --> J[Supplier and Internal Confirmation]
+    J --> K[Monitoring Dashboard]
